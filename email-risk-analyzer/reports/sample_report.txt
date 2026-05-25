@@ -1,0 +1,12 @@
+Sample Email Risk Report
+========================
+Sender       : support-paypal@gmail.com
+Subject      : URGENT: Verify your account immediately
+Classification: High Risk (score 87/100)
+
+Highlights:
+- Sender: Public domain (gmail.com) used with corporate-sounding local part containing 'paypal'
+- Urgent language: urgent, immediately, verify immediately
+- Sensitive data request: password, otp
+- Fake login phrasing: verify your account
+- Risky URLs: http://paypa1-security.top/login (Suspicious TLD .top, Possible paypal look-alike domain, Non-HTTPS link, Login/verify path on non-brand domain)
